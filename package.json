@@ -5,7 +5,7 @@
 	"module": "main.ts",
 	"dependencies": {
 		"@biomejs/biome": "^1.9.4",
-		"@castdrian/kdapi": "0.5.0",
+		"@castdrian/kdapi": "^1.0.0",
 		"@neato/config": "^4.1.0",
 		"@prevter/tiktok-scraper": "^1.0.1",
 		"@sapphire/decorators": "^6.2.0",
