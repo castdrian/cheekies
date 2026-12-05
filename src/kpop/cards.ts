@@ -65,6 +65,7 @@ function nativeNames(names: Names): string {
 
 function sourceLine(sources: Sources): string {
 	const links = [
+		isWebUrl(sources.fandom) && `[Kpop Wiki](${sources.fandom})`,
 		isWebUrl(sources.kpopping) && `[kpopping](${sources.kpopping})`,
 		sources.wikidata &&
 			`[Wikidata](https://www.wikidata.org/wiki/${sources.wikidata})`,
