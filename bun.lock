@@ -6,7 +6,7 @@
       "name": "cheekies",
       "dependencies": {
         "@biomejs/biome": "^1.9.4",
-        "@castdrian/kdapi": "^1.0.0",
+        "@castdrian/kdapi": "^1.0.1",
         "@neato/config": "^4.1.0",
         "@prevter/tiktok-scraper": "^1.0.1",
         "@sapphire/decorators": "^6.2.0",
@@ -57,7 +57,7 @@
 
     "@biomejs/cli-win32-x64": ["@biomejs/cli-win32-x64@1.9.4", "", { "os": "win32", "cpu": "x64" }, "sha512-8Y5wMhVIPaWe6jw2H+KlEm4wP/f7EW3810ZLmDlrEEy5KvBsb9ECEfu/kMWD484ijfQ8+nIi0giMgu9g1UAuuA=="],
 
-    "@castdrian/kdapi": ["@castdrian/kdapi@1.0.0", "https://npm.pkg.github.com/download/@castdrian/kdapi/1.0.0/d0a035fcb19ecf21795775e7e2515e81e3caab91", {}, "sha512-cmLLnkAFhqSlzYxsmsH25l8pP6JS4pOx8/5a0xjY/DBULohFc0yKJ2eA49pXdQlmrLVzPX8gzf5SDdbhezmtRg=="],
+    "@castdrian/kdapi": ["@castdrian/kdapi@1.0.1", "https://npm.pkg.github.com/download/@castdrian/kdapi/1.0.1/17e00527be0a9fd47090ee935d0e5080ef136354", {}, "sha512-zv7BmhFLe/0dPZQ9or6Sxsqy+e1bboGN/YUbi21Lk4GVrBa4t9PCwaGV8hz/l7TnM9FB/vV+ETwprByb1JuaDg=="],
 
     "@discordjs/builders": ["@discordjs/builders@1.14.1", "", { "dependencies": { "@discordjs/formatters": "^0.6.2", "@discordjs/util": "^1.2.0", "@sapphire/shapeshift": "^4.0.0", "discord-api-types": "^0.38.40", "fast-deep-equal": "^3.1.3", "ts-mixer": "^6.0.4", "tslib": "^2.6.3" } }, "sha512-gSKkhXLqs96TCzk66VZuHHl8z2bQMJFGwrXC0f33ngK+FLNau4hU1PYny3DNJfNdSH+gVMzE85/d5FQ2BpcNwQ=="],
 

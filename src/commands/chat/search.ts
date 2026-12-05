@@ -1,4 +1,4 @@
-import { type EntityType, kdapi } from "@castdrian/kdapi";
+import { kdapi } from "@castdrian/kdapi";
 import { Command } from "@sapphire/framework";
 import {
 	ApplicationIntegrationType,
@@ -11,17 +11,12 @@ import {
 import { entityCard, resultsCard } from "@src/kpop/cards";
 import { autocompleteChoices, resolveQuery } from "@src/kpop/resolve";
 
-function searchType(value: string | null): EntityType | "all" {
-	return value === "idol" || value === "group" ? value : "all";
-}
-
 export class SearchCommand extends Command {
 	public override async chatInputRun(interaction: ChatInputCommandInteraction) {
 		try {
 			const api = kdapi();
 			const query = interaction.options.getString("query", true);
-			const type = searchType(interaction.options.getString("type"));
-			const resolution = resolveQuery(api, query, type);
+			const resolution = resolveQuery(api, query);
 
 			if (resolution.kind === "none") {
 				return interaction.reply({
@@ -56,8 +51,7 @@ export class SearchCommand extends Command {
 	public override async autocompleteRun(interaction: AutocompleteInteraction) {
 		try {
 			const { value } = interaction.options.getFocused(true);
-			const type = searchType(interaction.options.getString("type"));
-			await interaction.respond(autocompleteChoices(kdapi(), value, type));
+			await interaction.respond(autocompleteChoices(kdapi(), value));
 		} catch (ex) {
 			this.container.logger.error(ex);
 			await interaction.respond([]).catch(() => {});
@@ -84,15 +78,6 @@ export class SearchCommand extends Command {
 						.setDescription("idol or group name, in any language")
 						.setRequired(true)
 						.setAutocomplete(true),
-				)
-				.addStringOption((option) =>
-					option
-						.setName("type")
-						.setDescription("limit results to idols or groups")
-						.addChoices(
-							{ name: "idols", value: "idol" },
-							{ name: "groups", value: "group" },
-						),
 				),
 		);
 	}
