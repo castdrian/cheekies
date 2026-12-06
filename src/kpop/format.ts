@@ -90,6 +90,7 @@ const SOCIAL_LABELS: [keyof Socials, string][] = [
 	["x", "X"],
 	["youtube", "YouTube"],
 	["spotify", "Spotify"],
+	["deezer", "Deezer"],
 	["tiktok", "TikTok"],
 	["weverse", "Weverse"],
 	["fancafe", "Fancafe"],
