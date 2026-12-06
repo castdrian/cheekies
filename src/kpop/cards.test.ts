@@ -113,6 +113,16 @@ describe("resolve", () => {
 		expect(resolution.kind).toBe("results");
 	});
 
+	test("agency names list their acts", () => {
+		const resolution = resolveQuery(api, "starship");
+		expect(resolution.kind).toBe("results");
+		const names =
+			resolution.kind === "results"
+				? resolution.results.map((r) => r.item.name)
+				: [];
+		expect(names).toContain("IVE");
+	});
+
 	test("unknown queries resolve to nothing", () => {
 		expect(resolveQuery(api, "zzqqxxjj").kind).toBe("none");
 	});

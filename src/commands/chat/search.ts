@@ -75,7 +75,9 @@ export class SearchCommand extends Command {
 				.addStringOption((option) =>
 					option
 						.setName("query")
-						.setDescription("idol or group name, in any language")
+						.setDescription(
+							"idol, group or agency name in any language, optionally with a debut year",
+						)
 						.setRequired(true)
 						.setAutocomplete(true),
 				),
