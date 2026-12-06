@@ -66,6 +66,7 @@ function nativeNames(names: Names): string {
 function sourceLine(sources: Sources): string {
 	const links = [
 		isWebUrl(sources.fandom) && `[Kpop Wiki](${sources.fandom})`,
+		isWebUrl(sources.kprofiles) && `[kprofiles](${sources.kprofiles})`,
 		isWebUrl(sources.kpopping) && `[kpopping](${sources.kpopping})`,
 		sources.wikidata &&
 			`[Wikidata](https://www.wikidata.org/wiki/${sources.wikidata})`,
@@ -182,6 +183,7 @@ export function idolCard(api: KDApi, idol: Idol): ContainerBuilder {
 
 	const physical = [
 		idol.heightCm && `**Height** ${idol.heightCm} cm`,
+		idol.weightKg && `**Weight** ${idol.weightKg} kg`,
 		idol.bloodType && `**Blood type** ${idol.bloodType}`,
 		idol.mbti && `**MBTI** ${idol.mbti}`,
 		idol.zodiac && `**Zodiac** ${idol.zodiac}`,
@@ -194,6 +196,8 @@ export function idolCard(api: KDApi, idol: Idol): ContainerBuilder {
 				idol.birthDate && `**Born** ${formatDate(idol.birthDate, true)}`,
 				idol.debutDate && `**Debut** ${formatDate(idol.debutDate, true)}`,
 				`**Status** ${idolStatus(idol)}`,
+				idol.positions?.length &&
+					`**Position** ${truncate(idol.positions.join(", "), 120)}`,
 				idol.country &&
 					`**Nationality** ${flag(idol.country.code)}${idol.country.name}${idol.hometown ? ` · ${idol.hometown}` : ""}`,
 				physical.length > 0 && physical.join(" · "),
