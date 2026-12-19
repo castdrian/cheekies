@@ -40,7 +40,7 @@
 		"bun-types": "^1.4.5",
 		"git-cz": "^4.9.0",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.6.2",
+		"lint-staged": "^17.7.0",
 		"typescript": "^5.8.3"
 	},
 	"lint-staged": {
