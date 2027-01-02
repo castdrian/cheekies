@@ -13,10 +13,10 @@
 		"@sapphire/framework": "^5.5.1",
 		"@sapphire/plugin-logger": "^4.1.0",
 		"@the-convocation/twitter-scraper": "^0.22.3",
-		"discord.js": "^14.28.1",
+		"discord.js": "^14.29.0",
 		"drizzle-kit": "^0.31.11",
 		"drizzle-orm": "^0.45.4",
-		"fast-fuzzy": "^1.12.0",
+		"fast-fuzzy": "^1.12.1",
 		"ko-fuzzy": "^1.0.0",
 		"systeminformation": "^5.33.26",
 		"zod": "^4.6.7"
@@ -37,10 +37,10 @@
 		"test:coverage": "bun test --coverage"
 	},
 	"devDependencies": {
-		"bun-types": "^1.4.5",
+		"bun-types": "^1.5.0",
 		"git-cz": "^4.9.0",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.6.2",
+		"lint-staged": "^17.7.1",
 		"typescript": "^5.8.3"
 	},
 	"lint-staged": {
